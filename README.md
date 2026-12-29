@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.kushagragangwar.in/"><img src="https://img.shields.io/badge/Portfolio-fde725?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/kushagra6434/"><img src="https://img.shields.io/badge/LinkedIn-1f6f78?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://www.kushagragangwar.in/blog"><img src="https://img.shields.io/badge/Writing-1f6f78?style=for-the-badge" alt="Writing"></a>
-  <a href="mailto:kushagra6434@gmail.com"><img src="https://img.shields.io/badge/Email-1f6f78?style=for-the-badge" alt="Email"></a>
+  <a href="https://www.kushagragangwar.in/"><img src="assets/badge-portfolio.svg" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/kushagra6434/"><img src="assets/badge-linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://www.kushagragangwar.in/blog"><img src="assets/badge-writing.svg" alt="Writing"></a>
+  <a href="mailto:kushagra6434@gmail.com"><img src="assets/badge-email.svg" alt="Email"></a>
 </p>
 
 Hi, I'm Kushagra. I build the tasks, sandboxes and graders that AI agents train and get tested on. Then I check that a high score means the agent did the work, and didn't just find a loophole.
@@ -33,13 +33,16 @@ You changed your agent's harness. Did the agent get better?
 
 Both are early and under active development.
 
-## Apps I've built
+## What I've built
 
-| Project | What it does | Built with |
-|:--|:--|:--|
-| [**Muscle Track**](https://github.com/Uriyo/muscle_track) · [live](https://muscle-track-seven.vercel.app) | A gym tracker with one-tap set logging, a muscle heat map, voice logging and an AI coach. Works offline. | React, TypeScript, Supabase |
-| [**Daybook**](https://github.com/Uriyo/expense_tracker) | A chat-first expense tracker. Type "coffee 150 and auto 80", or send a cart or payment screenshot, and it logs the spend. | TypeScript, Gemini |
-| [**Smart Scheduler**](https://github.com/Uriyo/smart_scheduler_ai_agent) | A voice agent that finds free slots and books meetings in Google Calendar. | Python, LiveKit, Gemini |
+| Project | What it does |
+|:--|:--|
+| **Multi-SWE-bench style tasks** | A pipeline for multi-language software engineering tasks, the kind coding agents are trained and tested on. It has delivered 5,000 of them.<br><sub>LLM post-training, coding agents, evaluation</sub> |
+| **Prepzo.ai** | An AI career coach with resume reviews, career guidance and real-time mock interviews. I led the engineering end to end, and it reached 900+ users.<br><sub>Next.js, Flask, Pinecone, LiveKit, AWS</sub> |
+| [**Ragment**](https://github.com/Uriyo/studyllm-client) | Advanced RAG over your own documents, in the spirit of NotebookLM. Switch between vector, hybrid and multi-query search, turn on reranking, or go fully agentic. You can inspect every chunk the pipeline makes, including tables and images.<br><sub>Next.js, TypeScript, hybrid search, reranking, agentic RAG</sub> |
+| [**Muscle Track**](https://github.com/Uriyo/muscle_track) · [live](https://muscle-track-seven.vercel.app) | A gym tracker with one-tap set logging, a muscle heat map, voice logging and an AI coach. Works offline.<br><sub>React, TypeScript, Supabase</sub> |
+| [**Daybook**](https://github.com/Uriyo/expense_tracker) | A chat-first expense tracker. Type "coffee 150 and auto 80", or send a cart or payment screenshot, and it logs the spend.<br><sub>TypeScript, Gemini</sub> |
+| [**Smart Scheduler**](https://github.com/Uriyo/smart_scheduler_ai_agent) | A voice agent that finds free slots and books meetings in Google Calendar.<br><sub>Python, LiveKit, Gemini</sub> |
 
 ## Field notes from RL
 
@@ -60,7 +63,7 @@ Both are early and under active development.
 ## Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,ts,fastapi,flask,nodejs,nextjs,react,tailwind,postgres,redis,docker,aws" alt="Python, TypeScript, FastAPI, Flask, Node.js, Next.js, React, Tailwind CSS, PostgreSQL, Redis, Docker, AWS">
+  <img src="assets/tools.svg" alt="Python, TypeScript, FastAPI, Flask, Node.js, Next.js, React, Tailwind CSS, PostgreSQL, Redis, Docker, AWS">
 </p>
 
 Also LangGraph, LangSmith and Pinecone.
