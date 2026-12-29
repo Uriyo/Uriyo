@@ -7,21 +7,39 @@
 <p align="center">
   <a href="https://www.kushagragangwar.in/"><img src="https://img.shields.io/badge/Portfolio-fde725?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/kushagra6434/"><img src="https://img.shields.io/badge/LinkedIn-1f6f78?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://x.com/Kushagra_Gojo"><img src="https://img.shields.io/badge/X-1f6f78?style=for-the-badge" alt="X"></a>
   <a href="https://www.kushagragangwar.in/blog"><img src="https://img.shields.io/badge/Writing-1f6f78?style=for-the-badge" alt="Writing"></a>
   <a href="mailto:kushagra6434@gmail.com"><img src="https://img.shields.io/badge/Email-1f6f78?style=for-the-badge" alt="Email"></a>
 </p>
 
-Hi, I'm Kushagra, a software engineer at **Ethara AI** in Delhi, India. I build the tasks, sandboxes and graders that agents train and get tested on. Then I check that a high score means the agent did the work, and didn't just find a loophole.
+Hi, I'm Kushagra. I build the tasks, sandboxes and graders that AI agents train and get tested on. Then I check that a high score means the agent did the work, and didn't just find a loophole.
 
-## Building now
+## Agents and evals
 
-| Project | What it does |
-|:--|:--|
-| [**TermGym**](https://github.com/Uriyo/termgym) | An RL environment for terminal and file-operation agents. Tasks come from seeds, run in locked-down containers and are graded on the final filesystem. Every task family is tested against scripted cheats. |
-| [**ADE**](https://github.com/Uriyo/ADE) | You changed your agent's harness. Did the agent get better? ADE runs two versions on the same coding tasks and tells you if the difference is real or noise. |
+### [TermGym](https://github.com/Uriyo/termgym)
 
-Both are early, and both are in the open.
+An RL environment and eval harness for terminal and file-operation agents.
+
+- Tasks are generated from seeds and run in locked-down containers.
+- Grading happens outside the container, on the final filesystem. Lose data or touch a file you should have left alone, and the reward is 0.
+- Every task family is tested against a reference solution, an agent that does nothing, and a set of scripted cheats.
+
+### [ADE: Agent Development Environment](https://github.com/Uriyo/ADE)
+
+You changed your agent's harness. Did the agent get better?
+
+- Runs two harness versions on the same coding tasks and names a winner only when the statistics hold up.
+- Records every run as a trace, so you can open a failure and find the step where it went wrong.
+- Shows which phase each agent is in, live: explore, edit, test, grade.
+
+Both are early and under active development.
+
+## Apps I've built
+
+| Project | What it does | Built with |
+|:--|:--|:--|
+| [**Muscle Track**](https://github.com/Uriyo/muscle_track) · [live](https://muscle-track-seven.vercel.app) | A gym tracker with one-tap set logging, a muscle heat map, voice logging and an AI coach. Works offline. | React, TypeScript, Supabase |
+| [**Daybook**](https://github.com/Uriyo/expense_tracker) | A chat-first expense tracker. Type "coffee 150 and auto 80", or send a cart or payment screenshot, and it logs the spend. | TypeScript, Gemini |
+| [**Smart Scheduler**](https://github.com/Uriyo/smart_scheduler_ai_agent) | A voice agent that finds free slots and books meetings in Google Calendar. | Python, LiveKit, Gemini |
 
 ## Field notes from RL
 
@@ -38,14 +56,6 @@ Both are early, and both are in the open.
   <img src="assets/meme-eval-score.jpg" width="54.8%" alt="This is fine meme. Eval score went up 30%. The test set was in the training data.">
 </p>
 </details>
-
-## Work so far
-
-- **Ethara AI**, 2026 to now. Post-training data pipelines and eval harnesses, including a pipeline that delivered 5,000 multi-language SWE tasks to a client.
-- **Prepzo.ai**, 2025 to 2026. Led engineering on an AI career coach with resume reviews and live mock interviews, used by 900+ people.
-- **SYMB Technologies**, 2024. REST APIs and backend automation with Node.js, Flask and PostgreSQL.
-
-AWS Certified Cloud Practitioner · Smart India Hackathon 2022 grand finalist · Flipkart Grid 2022 runner-up
 
 ## Tools
 
